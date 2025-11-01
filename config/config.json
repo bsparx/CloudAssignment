@@ -1,0 +1,27 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "events-manager-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/eventsManager/EventsManagerWebPart.js",
+          "manifest": "./src/webparts/eventsManager/EventsManagerWebPart.manifest.json"
+        }
+      ]
+    },
+    "events-admin-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/eventsAdmin/EventsAdminWebPart.js",
+          "manifest": "./src/webparts/eventsAdmin/EventsAdminWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "EventsManagerWebPartStrings": "lib/webparts/eventsManager/loc/{locale}.js",
+    "EventsAdminWebPartStrings": "lib/webparts/eventsAdmin/loc/{locale}.js"
+  }
+}

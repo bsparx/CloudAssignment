@@ -1,0 +1,373 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.eventsAdmin {
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  :global {
+    .ms-TextField-fieldGroup {
+      border-radius: 8px;
+      border: 2px solid #e0e0e0;
+      transition: all 0.3s ease;
+      
+      &:hover {
+        border-color: #667eea;
+      }
+      
+      &:focus-within {
+        border-color: #667eea;
+        box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+      }
+    }
+
+    .ms-Button--primary {
+      border-radius: 8px;
+      height: 48px;
+      font-weight: 600;
+      font-size: 16px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      border: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+
+      &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+        background: linear-gradient(135deg, #5568d3 0%, #6a4191 100%);
+      }
+
+      &:active {
+        transform: translateY(0);
+      }
+
+      &:disabled {
+        opacity: 0.6;
+        transform: none;
+        box-shadow: none;
+      }
+    }
+
+    .ms-DatePicker {
+      .ms-TextField-fieldGroup {
+        border-radius: 8px;
+      }
+    }
+
+    .ms-Label {
+      font-weight: 600;
+      color: #333;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+  }
+
+  .loadingContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  }
+
+  .noPermission {
+    background: white;
+    border-radius: 16px;
+    padding: 60px 40px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin: 0 auto;
+
+    .lockIcon {
+      font-size: 80px;
+      color: #ff6b6b;
+      margin-bottom: 20px;
+    }
+
+    .noPermissionTitle {
+      color: #333;
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+  }
+
+  .container {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    width: 100%;
+    overflow: hidden;
+    animation: slideUp 0.5s ease-out;
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 40px;
+    text-align: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+
+    .headerIcon {
+      font-size: 48px;
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .title {
+      color: white;
+      font-weight: 700;
+      margin-bottom: 8px;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      display: block;
+    }
+
+    .subtitle {
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 16px;
+      display: block;
+    }
+  }
+
+  .organizerSection {
+    margin: 20px 20px 0;
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    border: 2px solid rgba(102, 126, 234, 0.2);
+    animation: slideDown 0.3s ease-out;
+
+    .organizerIcon {
+      font-size: 40px;
+      color: #667eea;
+      flex-shrink: 0;
+    }
+
+    .organizerDetails {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+
+      .organizerLabel {
+        color: #666;
+        font-weight: 600;
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .organizerName {
+        color: #333;
+        font-weight: 700;
+        font-size: 18px;
+      }
+
+      .organizerEmail {
+        color: #667eea;
+        font-size: 14px;
+      }
+    }
+  }
+
+  .messageBar {
+    margin: 20px 20px 0;
+    border-radius: 8px;
+    animation: slideDown 0.3s ease-out;
+  }
+
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .formContainer {
+    padding: 40px;
+  }
+
+  .formField {
+    margin-bottom: 8px;
+
+    .textField {
+      width: 100%;
+    }
+
+    .datePicker {
+      width: 100%;
+    }
+
+    .errorText {
+      color: #d13438;
+      display: block;
+      margin-top: 4px;
+      font-size: 12px;
+    }
+
+    .helperText {
+      color: #666;
+      display: block;
+      margin-top: 4px;
+      font-style: italic;
+    }
+  }
+
+  .organizerDisplay {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+    margin-top: 8px;
+
+    .organizerIcon {
+      font-size: 40px;
+      color: white;
+      flex-shrink: 0;
+    }
+
+    .organizerInfo {
+      flex: 1;
+
+      .organizerName {
+        display: block;
+        color: white;
+        font-size: 18px;
+        font-weight: 700;
+        margin-bottom: 4px;
+      }
+
+      .organizerEmail {
+        display: block;
+        color: rgba(255, 255, 255, 0.9);
+        margin-bottom: 8px;
+      }
+
+      .helperText {
+        color: rgba(255, 255, 255, 0.8);
+        font-size: 12px;
+      }
+    }
+  }
+
+  .buttonContainer {
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid #e0e0e0;
+
+    .submitButton {
+      width: 100%;
+      max-width: 300px;
+      display: block;
+      margin: 0 auto;
+    }
+  }
+}
+
+// Responsive design
+@media (max-width: 768px) {
+  .eventsAdmin {
+    padding: 10px;
+
+    .container {
+      border-radius: 12px;
+    }
+
+    .header {
+      padding: 30px 20px;
+
+      .headerIcon {
+        font-size: 36px;
+      }
+
+      .title {
+        font-size: 24px;
+      }
+
+      .subtitle {
+        font-size: 14px;
+      }
+    }
+
+    .formContainer {
+      padding: 24px 20px;
+    }
+
+    .buttonContainer {
+      .submitButton {
+        max-width: 100%;
+      }
+    }
+  }
+}
+
+// Dark theme support
+@media (prefers-color-scheme: dark) {
+  .eventsAdmin {
+    .container {
+      background: #1e1e1e;
+      color: #fff;
+    }
+
+    .noPermission {
+      background: #1e1e1e;
+      color: #fff;
+
+      .noPermissionTitle {
+        color: #fff;
+      }
+    }
+
+    :global {
+      .ms-TextField-fieldGroup {
+        background: #2d2d2d;
+        border-color: #404040;
+        color: #fff;
+
+        input {
+          color: #fff;
+        }
+      }
+
+      .ms-Label {
+        color: #fff;
+      }
+    }
+
+    .formField {
+      .helperText {
+        color: #aaa;
+      }
+    }
+  }
+}

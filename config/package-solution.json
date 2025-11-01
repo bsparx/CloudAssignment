@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spfx-events-webpart-client-side-solution",
+    "id": "a1867b02-9fe3-4c89-b5fe-60a8a92ecdd9",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "spfx-events-webpart description"
+      },
+      "longDescription": {
+        "default": "spfx-events-webpart description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spfx-events-webpart Feature",
+        "description": "The feature that activates elements of the spfx-events-webpart solution.",
+        "id": "76fd2af5-84a4-4830-884b-70a04150af4a",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spfx-events-webpart.sppkg"
+  }
+}

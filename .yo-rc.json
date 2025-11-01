@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.14.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "spfx-events-webpart",
+    "libraryId": "a1867b02-9fe3-4c89-b5fe-60a8a92ecdd9",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "spfx-events-webpart",
+    "solutionShortDescription": "spfx-events-webpart description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
